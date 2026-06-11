@@ -1,0 +1,143 @@
+\documentclass[a4paper,10pt]{article}
+
+% ---------- Packages ----------
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{geometry}
+\usepackage{lmodern}
+\usepackage{helvet}
+\usepackage{parskip}
+
+% ---------- Page Geometry ----------
+\geometry{top=0.8cm, bottom=0.5cm, left=0.7cm, right=0.7cm}
+
+% ---------- Link Colors ----------
+\hypersetup{colorlinks=true, urlcolor=blue}
+
+% ---------- Section Formatting ----------
+\titleformat{\section}{\vspace{0pt}\scshape\raggedright\large}{}{0em}{}[\vspace{1pt}\titlerule\vspace{1pt}]
+
+% ---------- Bullet Styling ----------
+\setlist[itemize]{noitemsep, topsep=3pt, leftmargin=0.18in, label=\textbullet, itemsep=2pt}
+
+% ---------- Commands ----------
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+  \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill \textit{#4}\vspace{2pt}
+}
+\newcommand{\resumeSubItem}[1]{\item #1 \vspace{1pt}}
+
+% ---------- Document ----------
+\begin{document}
+\pagestyle{empty}
+
+% ---------- Header ----------
+\begin{center}
+    {\Large \textbf{Dhruv Prajapati}}\\[4pt]
+    \href{mailto:dpdhruvprajapati@gmail.com}{dpdhruvprajapati@gmail.com} $\vert$
+    +91 82000 56075 $\vert$ Ahmedabad, India $\vert$
+    \href{https://linkedin.com/in/imdhruv99}{\textcolor{blue}{LinkedIn}} $\vert$
+    \href{https://github.com/imdhruv99}{\textcolor{blue}{GitHub}} $\vert$
+    \href{https://dhruv-prajapati.vercel.app}{\textcolor{blue}{Portfolio}}
+\end{center}
+
+% ---------- Summary ----------
+\section{Professional Summary}
+Platform \& Distributed Systems Engineer with \textbf{6+ years} spent close to the metal --- large Kafka and Storm fleets, multi-cloud Kubernetes, and the kind of cluster upgrades you do carefully because a million messages a second don't pause for you. I ran rolling upgrades across 56 Storm clusters and 14 Kafka environments, owned blue-green rollout for 80+ microservices, and bootstrapped four clouds from scratch. ML is part of the toolkit too --- I built the XGBoost lag-prediction that now quiets the on-call pager --- but the throughline is reliability at scale. \textbf{CKA}, \textbf{CKS}, and \textbf{AWS ML Specialty} certified.
+
+% ---------- Experience ----------
+\section{Experience}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+  \resumeSubheading
+    {Software Engineer 4 (Staff-Equivalent) -- HPE / Juniper Networks}{Dec 2023 -- Present}
+    {Platform Engineering \& Distributed Systems}{Bangalore, India}
+    \begin{itemize}
+        \resumeSubItem{Ran rolling upgrades across \textbf{56 Apache Storm clusters} (4 clusters $\times$ 14 environments, 5 to 150+ VMs each) --- AMI refreshes, Python codebase migration, and topology upgrades --- without dropping the streaming workloads riding on top.}
+        \resumeSubItem{Upgraded \textbf{Apache Kafka} across 14 environments (3 to 135 nodes per cluster, 256 GB RAM boxes) at peaks near \textbf{1M messages/second}, keeping message loss at zero through the rollout.}
+        \resumeSubItem{Owned the \textbf{blue-green deployment} cycle for \textbf{80+ Kubernetes microservices} across multiple clouds, which kept releases boring --- the way they should be.}
+        \resumeSubItem{Bootstrapped \textbf{four clouds end to end} --- Kafka, Airflow, Storm, and K8s services from scratch, DNS configured, connectivity validated before handoff.}
+        \resumeSubItem{Retired an unused metrics-ingestion pipeline and saved \textbf{\$40,000/month per environment}; held \textbf{99.9\%} platform uptime across services.}
+        \resumeSubItem{Added ML-augmented observability: XGBoost models predict lag in Storm topologies, Kafka topics, and Flink views, cutting 50--70 PagerDuty pages across 14 environments and lightening the rotation for 100+ engineers.}
+        \resumeSubItem{Stood up SLIs/SLOs and alerting on Prometheus + Grafana platform-wide, and folded DevSecOps and IaC into the CI/CD path.}
+        \resumeSubItem{Ran 6+ enablement sessions (100+ attendees each) for engineers and TSEs on platform internals, infra flows, and the automation codebase.}
+    \end{itemize}
+
+  \resumeSubheading
+    {Senior Software Engineer -- IBM}{Aug 2023 -- Dec 2023}
+    {Platform Engineering \& DevOps}{Ahmedabad, India}
+    \begin{itemize}
+        \resumeSubItem{Led K8s cluster upgrades and hardening that cut deployment incidents 35\% and standardised environment config across teams; cleared 70\% of critical CVEs with Trivy.}
+        \resumeSubItem{Authored Ansible playbooks for MongoDB monitoring (40\% faster on-call response) and tightened Jenkins CI/CD for a 25\% shorter build cycle.}
+    \end{itemize}
+
+  \resumeSubheading
+    {Senior Software Engineer -- Crest Data Systems}{Jun 2020 -- Jul 2023}
+    {Cloud Platform \& Infrastructure Engineering}{Ahmedabad, India}
+    \begin{itemize}
+        \resumeSubItem{Architected and scaled \textbf{AKS} infrastructure with Terraform to a 99.9\% SLA; brought in Security-as-Code and IaC, improving compliance posture 70\%.}
+        \resumeSubItem{Drove Terraform + Jenkins IaC/CI-CD adoption, raising deployment frequency while improving release reliability; cut data-collection latency 85\% on Azure Logic Apps workflows.}
+        \resumeSubItem{Built automated SLO dashboards that removed 80\% of manual reporting; designed REST APIs for multi-team microservices integration and mentored juniors.}
+    \end{itemize}
+
+  \resumeSubheading
+    {Software Engineer -- Softvan Pvt. Ltd.}{Jun 2019 -- Jun 2020}
+    {Backend \& ML Engineering}{Ahmedabad, India}
+    \begin{itemize}
+        \resumeSubItem{Built backend services and REST APIs for internal apps; shipped an XGBoost employee-retention model (85\% accuracy) into production with DevOps.}
+    \end{itemize}
+
+\end{itemize}
+
+% ---------- Education ----------
+\section{Education}
+\textbf{Bachelor of Engineering in Computer Engineering} \hfill June 2016 -- June 2020\\
+Government Engineering College, Modasa, Gujarat $\vert$ \textbf{CGPA:} 8.6/10
+
+% ---------- Certifications ----------
+\section{Certifications}
+\textbf{AWS Certified Machine Learning -- Specialty} -- AWS \hfill June 2025 -- June 2028\\
+\textbf{Certified Kubernetes Security Specialist (CKS)} -- CNCF \hfill June 2024 -- June 2026\\
+\textbf{Certified Kubernetes Administrator (CKA)} -- CNCF \hfill Mar 2024 -- Mar 2026
+
+% ---------- Projects ----------
+\section{Notable Projects}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+  \item \textbf{TSI Analyzer -- Fleet-Scale Diagnostic Platform (sole owner, 2.5+ yrs):}
+  Distributed diagnostics platform ingesting and triaging support data from 500+ Juniper SSR routers --- backend-heavy services, production ML pipelines (anomaly detection + Champion--Challenger MLOps), and real-time Flink streaming. Owned HLD, LLD, infra, and delivery.\\
+  \textit{Stack:} Python, Flask, React, D3.js, PostgreSQL, Redis, Kafka, Flink, Dagster, MinIO, Ollama, ChromaDB, Docker, NGINX, Jenkins
+
+  \item \textbf{Network Chaos Engine (OSS):}
+  High-throughput network telemetry generator and ingestion pipeline for chaos-testing distributed monitoring systems.\\
+  \textit{Stack:} Python, Kafka, Docker, PostgreSQL $\vert$ \href{https://github.com/imdhruv99/Network-Chaos-Engine}{\textcolor{blue}{github.com/imdhruv99/Network-Chaos-Engine}}
+
+  \item \textbf{Kafka Migration \& Compatibility Framework:}
+  Backward-compatible producers/consumers across a v2.1.1 $\to$ v3.7.2 migration with zero downtime; schema stability held across 1M+ events/day.\\
+  \textit{Stack:} Java, Go, Python, Kafka
+
+  \item \textbf{Automated SLO \& Observability Platform:}
+  Auto-generated SLO dashboards and alerting that retired manual reporting; built on Prometheus + Grafana for live platform health.\\
+  \textit{Stack:} Python, Docker, Prometheus, Grafana, Terraform
+
+\end{itemize}
+
+% ---------- Skills ----------
+\section{Technical Skills}
+\textbf{Orchestration \& Streaming:} Apache Kafka, Apache Storm, Apache Flink, Apache Airflow, Dagster \\
+\textbf{Containers \& Cloud:} Kubernetes, Docker, Helm, AWS, Azure (AKS), GCP, blue-green deployment, CI/CD \\
+\textbf{IaC \& DevOps:} Terraform, Terragrunt, Ansible, Jenkins, ArgoCD, Prometheus, Grafana \\
+\textbf{Languages:} Python, Bash, SQL, Java, Go \\
+\textbf{ML (secondary):} XGBoost, scikit-learn, Dagster, MLflow, Champion--Challenger evaluation \\
+\textbf{Databases \& Storage:} PostgreSQL, Redis, MinIO \\
+\textbf{Security:} Trivy, JWT/OAuth2, Security-as-Code (CKS) \\
+\textbf{AI / LLM Infra:} Ollama, ChromaDB, LangChain, LangGraph, RAG, NVIDIA L40 GPU infra
+
+\end{document}

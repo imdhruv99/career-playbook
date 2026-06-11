@@ -1,0 +1,153 @@
+\documentclass[a4paper,10pt]{article}
+
+% ---------- Packages ----------
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{geometry}
+\usepackage{lmodern}
+\usepackage{helvet}
+\usepackage{parskip}
+
+% ---------- Page Geometry ----------
+\geometry{
+ top=0.8cm,
+ bottom=0.5cm,
+ left=0.7cm,
+ right=0.7cm
+}
+
+% ---------- Link Colors ----------
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue
+}
+
+% ---------- Section Formatting ----------
+\titleformat{\section}{
+ \vspace{0pt}\scshape\raggedright\large
+}{}{0em}{}[\vspace{1pt}\titlerule\vspace{1pt}]
+
+% ---------- Bullet Styling ----------
+\setlist[itemize]{noitemsep, topsep=3pt, leftmargin=0.18in, label=\textbullet, itemsep=2pt}
+
+% ---------- Commands ----------
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+  \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill \textit{#4}\vspace{2pt}
+}
+\newcommand{\resumeSubItem}[1]{\item #1 \vspace{1pt}}
+
+% ---------- Document ----------
+\begin{document}
+\pagestyle{empty}
+
+% ---------- Header ----------
+\begin{center}
+    {\Large \textbf{Dhruv Prajapati}}\\[4pt]
+    \href{mailto:dpdhruvprajapati@gmail.com}{dpdhruvprajapati@gmail.com} $\vert$
+    +91 82000 56075 $\vert$ Ahmedabad, India $\vert$
+    \href{https://linkedin.com/in/imdhruv99}{\textcolor{blue}{LinkedIn}} $\vert$
+    \href{https://github.com/imdhruv99}{\textcolor{blue}{GitHub}} $\vert$
+    \href{https://dhruv-prajapati.vercel.app}{\textcolor{blue}{Portfolio}}
+\end{center}
+
+% ---------- Summary ----------
+\section{Professional Summary}
+Staff-track ML \& AI Infrastructure Engineer with \textbf{6+ years} of experience designing and owning production ML systems, LLM infrastructure, and real-time AI pipelines. Sole architect and engineer of a \textbf{fleet-scale AI diagnostic platform} (500+ Juniper SSR routers) integrating multi-algorithm anomaly detection (Isolation Forest, HDBSCAN, LSTM Autoencoder, BERT), \textbf{Champion-Challenger model evaluation}, and full \textbf{LLM inference infrastructure} on in-house GPU hardware. Deep expertise in \textbf{MLOps, RAG pipelines, streaming ML, and Kubernetes-native model serving}. Holds \textbf{AWS ML Specialty, CKA, and CKS} certifications.
+
+% ---------- Experience ----------
+\section{Experience}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+  \resumeSubheading
+    {Software Engineer 4 (Staff-Equivalent) -- HPE / Juniper Networks}{Dec 2023 -- Present}
+    {ML Engineering \& AI Infrastructure}{Bangalore, India}
+    \begin{itemize}
+        \resumeSubItem{\textbf{Sole architect and engineer} of TSI Analyzer's AI/ML subsystem -- a production anomaly detection and root cause analysis platform for \textbf{500+ Juniper SSR routers}; owned end-to-end delivery including data engineering, model training pipelines, inference infrastructure, and MLOps for 2.5+ years.}
+        \resumeSubItem{Designed and deployed a \textbf{multi-algorithm anomaly detection system} (Network Interface, Device Interface, and System-Wide) using Isolation Forest, HDBSCAN, DBSCAN, AutoEncoder, \textbf{LSTM Autoencoder}, Sentence Transformers, and BERT; implemented \textbf{Champion-Challenger evaluation with automated ensemble model selection} for zero-touch production promotion.}
+        \resumeSubItem{Built and maintained full \textbf{LLM inference infrastructure} on in-house GPU servers (2$\times$ NVIDIA L40, 45 GB VRAM each; 512 GB RAM total): deployed Llama~3 and Gemma~4 via Ollama; hosted ChromaDB vector database; built \textbf{Apache Flink pipelines} (MinIO $\to$ Kafka $\to$ ChromaDB) powering RAG-based log triage and root cause analysis.}
+        \resumeSubItem{Orchestrated full \textbf{MLOps lifecycle} using Dagster: automated training pipelines, inference scheduling, feature engineering over 80+ SSR diagnostic commands, and model versioning with production rollback support.}
+        \resumeSubItem{Built production ML model for network anomaly detection achieving \textbf{85\% accuracy} with 20\% false positive reduction; integrated with real-time Kafka event streams for proactive alerting.}
+        \resumeSubItem{Implemented \textbf{LangChain + LangGraph} agentic workflows for automated log triage and support case routing; reduced average support case resolution time \textbf{8$\times$} (24 hrs $\to$ 3--5 hrs) in production.}
+        \resumeSubItem{Automated infrastructure cost pipeline saving \textbf{\$40,000/month}; sustained \textbf{99.9\% platform uptime} across all ML and API services.}
+    \end{itemize}
+
+  \resumeSubheading
+    {Senior Software Engineer -- IBM}{Aug 2023 -- Dec 2023}
+    {Platform Engineering \& DevOps}{Ahmedabad, India}
+    \begin{itemize}
+        \resumeSubItem{Upgraded and hardened production Kubernetes clusters, reducing deployment incidents by \textbf{35\%}; remediated Docker image vulnerabilities with Trivy, eliminating \textbf{70\% of critical CVEs}.}
+        \resumeSubItem{Authored Ansible playbooks for automated MongoDB monitoring and alerting, improving incident response time by \textbf{40\%}; optimised Jenkins CI/CD pipelines, cutting build cycle time by \textbf{25\%}.}
+    \end{itemize}
+
+  \resumeSubheading
+    {Senior Software Engineer -- Crest Data Systems}{Jun 2020 -- Jul 2023}
+    {Cloud Platform \& Data Engineering}{Ahmedabad, India}
+    \begin{itemize}
+        \resumeSubItem{Architected Azure Kubernetes Service (AKS) infrastructure with Terraform achieving \textbf{99.9\% SLA}; built automated SLO dashboards eliminating \textbf{80\% of manual reporting} overhead.}
+        \resumeSubItem{Optimised data ingestion workflows reducing end-to-end processing latency by \textbf{85\%}; implemented Security-as-Code and IaC patterns improving compliance posture by \textbf{70\%}.}
+        \resumeSubItem{Designed and implemented REST APIs for microservices platform; mentored junior engineers on clean architecture and software engineering best practices.}
+    \end{itemize}
+
+  \resumeSubheading
+    {Software Engineer -- Softvan Pvt. Ltd.}{Jun 2019 -- Jun 2020}
+    {ML \& Backend Engineering}{Ahmedabad, India}
+    \begin{itemize}
+        \resumeSubItem{Developed and deployed an XGBoost-based employee retention prediction model achieving \textbf{85\% accuracy}; collaborated with DevOps to operationalise the ML service in production.}
+    \end{itemize}
+
+\end{itemize}
+
+% ---------- Education ----------
+\section{Education}
+\textbf{Bachelor of Engineering in Computer Engineering} \hfill June 2016 -- June 2020\\
+Government Engineering College, Modasa, Gujarat $\vert$ \textbf{CGPA:} 8.6/10
+
+% ---------- Certifications ----------
+\section{Certifications}
+\textbf{AWS Certified Machine Learning -- Specialty} -- AWS \hfill June 2025 -- June 2028\\
+\textbf{Certified Kubernetes Security Specialist (CKS)} -- CNCF \hfill June 2024 -- June 2026\\
+\textbf{Certified Kubernetes Administrator (CKA)} -- CNCF \hfill Mar 2024 -- Mar 2026
+
+% ---------- Projects ----------
+\section{Notable Projects}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+  \item \textbf{TSI Analyzer -- AI-Powered Fleet Diagnostic Platform (End-to-End Owner):}
+  Production ML/AI platform for 500+ Juniper SSR routers: multi-algorithm anomaly detection (HDBSCAN, LSTM Autoencoder, BERT), Champion-Challenger model evaluation, LLM inference (Llama~3, Gemma~4), RAG-based log triage with ChromaDB, and Flink streaming pipelines. Sole architect and engineer for 2.5+ years.\\
+  \textit{Stack:} Python, PyTorch, Scikit-learn, Dagster, LangChain, LangGraph, Ollama, ChromaDB, Kafka, Flink, Flask, React.js, PostgreSQL, Redis, MinIO, Docker, NGINX
+
+  \item \textbf{Network Anomaly Detection Pipeline:}
+  Production-grade multi-algorithm anomaly detection system with Dagster-orchestrated training, Champion-Challenger evaluation, ensemble model selection, and automated production promotion with real-time Kafka-based alerting.\\
+  \textit{Stack:} Python, Scikit-learn, PyTorch, Dagster, Kafka, Docker, PostgreSQL, Prometheus
+
+  \item \textbf{LLM Inference \& RAG Infrastructure:}
+  In-house LLM deployment on GPU servers (NVIDIA L40) using Ollama; ChromaDB vector database; Flink pipelines for real-time log ingestion and vector embedding; LangChain/LangGraph agentic workflows for automated triage.\\
+  \textit{Stack:} Ollama, ChromaDB, Apache Flink, Apache Kafka, MinIO, LangChain, LangGraph, Python
+
+  \item \textbf{Kafka Migration \& Compatibility Framework:}
+  Backward-compatible Kafka producers and consumers spanning v2.1.1 $\to$ v3.7.2 with zero downtime; ensured message schema stability for ML event streams handling 1M+ records/day.\\
+  \textit{Stack:} Java, Go, Python, Apache Kafka
+
+\end{itemize}
+
+% ---------- Skills ----------
+\section{Technical Skills}
+\textbf{ML / AI:} Scikit-learn, PyTorch, TensorFlow, Keras, Hugging Face, LSTM, AutoEncoder, HDBSCAN, Isolation Forest, Sentence Transformers, BERT, XGBoost \\
+\textbf{LLM Infra:} Ollama, ChromaDB, LangChain, LangGraph, RAG, Llama 3, Gemma 4, NVIDIA L40 GPU Infra, GGUF quantization \\
+\textbf{MLOps:} Dagster, Apache Airflow, MLflow (learning), Kubeflow (learning), Ray Serve (learning), Champion-Challenger Evaluation \\
+\textbf{Streaming \& Data:} Apache Kafka, Apache Flink, Apache Storm, MinIO, PostgreSQL, Redis \\
+\textbf{Languages:} Python, Java, Go, JavaScript \\
+\textbf{Containers \& Orchestration:} Docker, Kubernetes, Helm \\
+\textbf{Cloud Platforms:} AWS (ML Specialty Certified), Azure, GCP \\
+\textbf{DevOps \& IaC:} Terraform, Ansible, Jenkins, Prometheus, Grafana, CI/CD \\
+\textbf{Frameworks:} Flask, FastAPI, React.js, Spring Boot
+
+\end{document}
